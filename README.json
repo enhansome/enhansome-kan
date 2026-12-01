@@ -1265,7 +1265,7 @@
             "open_issues": 266,
             "owner": "KindXiaoming",
             "repo": "pykan",
-            "stars": 16342,
+            "stars": 16341,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1878,7 +1878,7 @@
             "open_issues": 0,
             "owner": "catswe",
             "repo": "LinearKAN",
-            "stars": 20,
+            "stars": 21,
             "topics": [
               "deep-learning",
               "kan",
@@ -3241,7 +3241,7 @@
             "open_issues": 266,
             "owner": "KindXiaoming",
             "repo": "pykan",
-            "stars": 16342,
+            "stars": 16341,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -3521,7 +3521,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T13:21:07.687Z",
+    "last_updated": "2026-12-01T20:48:11.350Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.",
@@ -3533,7 +3533,7 @@
       "open_issues": 6,
       "owner": "mintisan",
       "repo": "awesome-kan",
-      "stars": 3295,
+      "stars": 3296,
       "topics": []
     },
     "original_repository_sha": "759e0be4d43cb861313f924a534f88849930c89f",
