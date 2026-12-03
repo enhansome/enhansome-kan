@@ -124,7 +124,7 @@
             "open_issues": 9,
             "owner": "IvanDrokin",
             "repo": "torch-conv-kan",
-            "stars": 531,
+            "stars": 532,
             "topics": [
               "computer-vision",
               "convolutional-neural-networks",
@@ -291,7 +291,7 @@
             "open_issues": 0,
             "owner": "srigas",
             "repo": "jaxKAN",
-            "stars": 112,
+            "stars": 113,
             "topics": [
               "flax",
               "jax",
@@ -583,7 +583,7 @@
             "open_issues": 0,
             "owner": "hoangthangta",
             "repo": "BSRBF_KAN",
-            "stars": 32,
+            "stars": 33,
             "topics": [
               "b-splines",
               "efficientkan",
@@ -1262,7 +1262,7 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2025-01-19T18:49:39Z",
-            "open_issues": 266,
+            "open_issues": 267,
             "owner": "KindXiaoming",
             "repo": "pykan",
             "stars": 16341,
@@ -1283,10 +1283,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2024-08-01T12:21:05Z",
-            "open_issues": 40,
+            "open_issues": 39,
             "owner": "Blealtan",
             "repo": "efficient-kan",
-            "stars": 4656,
+            "stars": 4655,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1307,7 +1307,7 @@
             "open_issues": 3,
             "owner": "GistNoesis",
             "repo": "FourierKAN",
-            "stars": 753,
+            "stars": 752,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1772,6 +1772,35 @@
         },
         {
           "node_type": "item",
+          "title": "BSRBF_KAN",
+          "description": "Combine B-Spline (BS) and Radial Basic Function (RBF) in Kolmogorov-Arnold Networks (KANs) |",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Combine B-Splines (BS) and Radial Basis Functions (RBF) in Kolmogorov-Arnold Networks (KANs)",
+            "homepage": null,
+            "id": 811308705,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-10-09T17:22:08Z",
+            "open_issues": 0,
+            "owner": "hoangthangta",
+            "repo": "BSRBF_KAN",
+            "stars": 33,
+            "topics": [
+              "b-splines",
+              "efficientkan",
+              "fast-kan",
+              "kans",
+              "kolmogorov-arnold-networks",
+              "mnist",
+              "radial-basis-function"
+            ]
+          },
+          "first_seen": "2026-08-28T15:15:01.843Z"
+        },
+        {
+          "node_type": "item",
           "title": "fKAN",
           "description": "fKAN: Fractional Kolmogorov-Arnold Networks with trainable Jacobi basis functions |",
           "children": [],
@@ -1788,35 +1817,6 @@
             "repo": "fKAN",
             "stars": 33,
             "topics": []
-          },
-          "first_seen": "2026-08-28T15:15:01.843Z"
-        },
-        {
-          "node_type": "item",
-          "title": "BSRBF_KAN",
-          "description": "Combine B-Spline (BS) and Radial Basic Function (RBF) in Kolmogorov-Arnold Networks (KANs) |",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Combine B-Splines (BS) and Radial Basis Functions (RBF) in Kolmogorov-Arnold Networks (KANs)",
-            "homepage": null,
-            "id": 811308705,
-            "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-09T17:22:08Z",
-            "open_issues": 0,
-            "owner": "hoangthangta",
-            "repo": "BSRBF_KAN",
-            "stars": 32,
-            "topics": [
-              "b-splines",
-              "efficientkan",
-              "fast-kan",
-              "kans",
-              "kolmogorov-arnold-networks",
-              "mnist",
-              "radial-basis-function"
-            ]
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
         },
@@ -2200,7 +2200,7 @@
                 "open_issues": 0,
                 "owner": "srigas",
                 "repo": "jaxKAN",
-                "stars": 112,
+                "stars": 113,
                 "topics": [
                   "flax",
                   "jax",
@@ -2217,7 +2217,7 @@
               "description": "KAN (Kolmogorov–Arnold Networks) in the MLX framework|",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "KAN (Kolmogorov–Arnold Networks) in the MLX framework for Apple Silicon",
                 "homepage": null,
                 "id": 833306812,
@@ -2343,7 +2343,7 @@
                 "open_issues": 9,
                 "owner": "IvanDrokin",
                 "repo": "torch-conv-kan",
-                "stars": 531,
+                "stars": 532,
                 "topics": [
                   "computer-vision",
                   "convolutional-neural-networks",
@@ -3238,7 +3238,7 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2025-01-19T18:49:39Z",
-            "open_issues": 266,
+            "open_issues": 267,
             "owner": "KindXiaoming",
             "repo": "pykan",
             "stars": 16341,
@@ -3521,7 +3521,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T20:48:11.350Z",
+    "last_updated": "2026-12-03T01:58:33.898Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.",
