@@ -15,11 +15,11 @@
             "id": 304116981,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-22T16:14:02Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-15T19:36:40Z",
+            "open_issues": 26,
             "owner": "pnnl",
             "repo": "neuromancer",
-            "stars": 1401,
+            "stars": 1407,
             "topics": [
               "constrained-optimization",
               "control-systems",
@@ -52,7 +52,7 @@
             "open_issues": 13,
             "owner": "AntonioTepsich",
             "repo": "Convolutional-KANs",
-            "stars": 919,
+            "stars": 921,
             "topics": [
               "cnn",
               "computer-vision",
@@ -77,7 +77,7 @@
             "open_issues": 16,
             "owner": "Adamdad",
             "repo": "kat",
-            "stars": 848,
+            "stars": 845,
             "topics": [
               "computer-vision",
               "kan",
@@ -103,7 +103,7 @@
             "open_issues": 41,
             "owner": "CUHK-AIM-Group",
             "repo": "U-KAN",
-            "stars": 563,
+            "stars": 564,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -124,7 +124,7 @@
             "open_issues": 9,
             "owner": "IvanDrokin",
             "repo": "torch-conv-kan",
-            "stars": 532,
+            "stars": 533,
             "topics": [
               "computer-vision",
               "convolutional-neural-networks",
@@ -155,6 +155,27 @@
               "computer-vision",
               "kolmogorov-arnold-networks"
             ]
+          },
+          "first_seen": "2026-08-28T15:15:01.843Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks",
+          "description": "code ｜",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "This is the code of my master thesis.",
+            "homepage": null,
+            "id": 480727972,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-02-07T07:03:51Z",
+            "open_issues": 0,
+            "owner": "yizheng-wang",
+            "repo": "Research-on-Solving-Partial-Differential-Equations-of-Solid-Mechanics-Based-on-PINN",
+            "stars": 229,
+            "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
         },
@@ -193,27 +214,6 @@
         },
         {
           "node_type": "item",
-          "title": "Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks",
-          "description": "code ｜",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "This is the code of my master thesis.",
-            "homepage": null,
-            "id": 480727972,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-02-07T07:03:51Z",
-            "open_issues": 0,
-            "owner": "yizheng-wang",
-            "repo": "Research-on-Solving-Partial-Differential-Equations-of-Solid-Mechanics-Based-on-PINN",
-            "stars": 225,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T15:15:01.843Z"
-        },
-        {
-          "node_type": "item",
           "title": "KAN or MLP: A Fairer Comparison",
           "description": "Under the same number of parameters or FLOPs, we find KAN outperforms MLP only in symbolic formula representing, but remains inferior to MLP on other tasks of machine learning, computer vision, NLP, and audio processing. We also conduct ablation studies on KAN and find that its advantage in symbolic formula representation mainly stems from its B-spline activation function. | code ｜",
           "children": [],
@@ -228,7 +228,7 @@
             "open_issues": 6,
             "owner": "yu-rp",
             "repo": "KANbeFair",
-            "stars": 188,
+            "stars": 189,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -249,7 +249,7 @@
             "open_issues": 1,
             "owner": "Jinfeng-Xu",
             "repo": "FKAN-GCF",
-            "stars": 137,
+            "stars": 122,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -270,7 +270,7 @@
             "open_issues": 0,
             "owner": "smilehanCN",
             "repo": "EasyTSF",
-            "stars": 120,
+            "stars": 121,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -291,7 +291,7 @@
             "open_issues": 0,
             "owner": "srigas",
             "repo": "jaxKAN",
-            "stars": 113,
+            "stars": 114,
             "topics": [
               "flax",
               "jax",
@@ -318,7 +318,7 @@
             "open_issues": 2,
             "owner": "quiqi",
             "repo": "relu_kan",
-            "stars": 103,
+            "stars": 104,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -372,7 +372,7 @@
             "open_issues": 3,
             "owner": "Ryanfzhang",
             "repo": "GraphKan",
-            "stars": 70,
+            "stars": 71,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -462,8 +462,8 @@
             "homepage": null,
             "id": 848273708,
             "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-09T17:22:21Z",
+            "license": "MIT",
+            "last_commit": "2026-12-18T12:30:33Z",
             "open_issues": 0,
             "owner": "hoangthangta",
             "repo": "FC_KAN",
@@ -491,8 +491,8 @@
             "homepage": null,
             "id": 900232849,
             "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-16T00:54:46Z",
+            "license": "MIT",
+            "last_commit": "2026-12-18T12:30:54Z",
             "open_issues": 0,
             "owner": "hoangthangta",
             "repo": "All-KAN",
@@ -524,8 +524,8 @@
             "homepage": null,
             "id": 900232849,
             "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-16T00:54:46Z",
+            "license": "MIT",
+            "last_commit": "2026-12-18T12:30:54Z",
             "open_issues": 0,
             "owner": "hoangthangta",
             "repo": "All-KAN",
@@ -548,6 +548,35 @@
         },
         {
           "node_type": "item",
+          "title": "BSRBF-KAN: A combination of B-splines and Radial Basic Functions in Kolmogorov-Arnold Networks",
+          "description": "code |",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Combine B-Splines (BS) and Radial Basis Functions (RBF) in Kolmogorov-Arnold Networks (KANs)",
+            "homepage": null,
+            "id": 811308705,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-18T12:29:49Z",
+            "open_issues": 0,
+            "owner": "hoangthangta",
+            "repo": "BSRBF_KAN",
+            "stars": 34,
+            "topics": [
+              "b-splines",
+              "efficientkan",
+              "fast-kan",
+              "kans",
+              "kolmogorov-arnold-networks",
+              "mnist",
+              "radial-basis-function"
+            ]
+          },
+          "first_seen": "2026-08-28T15:15:01.843Z"
+        },
+        {
+          "node_type": "item",
           "title": "fKAN: Fractional Kolmogorov-Arnold Networks with trainable Jacobi basis functions",
           "description": "code |",
           "children": [],
@@ -564,35 +593,6 @@
             "repo": "fKAN",
             "stars": 33,
             "topics": []
-          },
-          "first_seen": "2026-08-28T15:15:01.843Z"
-        },
-        {
-          "node_type": "item",
-          "title": "BSRBF-KAN: A combination of B-splines and Radial Basic Functions in Kolmogorov-Arnold Networks",
-          "description": "code |",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Combine B-Splines (BS) and Radial Basis Functions (RBF) in Kolmogorov-Arnold Networks (KANs)",
-            "homepage": null,
-            "id": 811308705,
-            "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-09T17:22:08Z",
-            "open_issues": 0,
-            "owner": "hoangthangta",
-            "repo": "BSRBF_KAN",
-            "stars": 33,
-            "topics": [
-              "b-splines",
-              "efficientkan",
-              "fast-kan",
-              "kans",
-              "kolmogorov-arnold-networks",
-              "mnist",
-              "radial-basis-function"
-            ]
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
         },
@@ -689,6 +689,34 @@
         },
         {
           "node_type": "item",
+          "title": "Kolmogorov-Arnold Networks for Dynamics",
+          "description": "Kolmogorov-Arnold Networks for Dynamics to estimate governing equations of dynamical systems. code",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Kolmogorov-Arnold Networks for Dynamics (KANDy) to learn governing equations from dynamical systems.",
+            "homepage": null,
+            "id": 1173474206,
+            "language": "Jupyter Notebook",
+            "license": null,
+            "last_commit": "2026-05-13T23:10:55Z",
+            "open_issues": 0,
+            "owner": "Center-For-Complex-Systems-Science",
+            "repo": "kandy",
+            "stars": 22,
+            "topics": [
+              "data-driven-dynamics",
+              "dynamical-systems",
+              "kandy",
+              "kolmogorov-arnold-networks",
+              "ode",
+              "partial-differential-equations"
+            ]
+          },
+          "first_seen": "2026-08-28T15:15:01.843Z"
+        },
+        {
+          "node_type": "item",
           "title": "Implicit Neural Representations with Fourier Kolmogorov-Arnold Networks",
           "description": "code |",
           "children": [],
@@ -710,29 +738,43 @@
         },
         {
           "node_type": "item",
-          "title": "Kolmogorov-Arnold Networks for Dynamics",
-          "description": "Kolmogorov-Arnold Networks for Dynamics to estimate governing equations of dynamical systems. code",
+          "title": "DropKAN: Regularizing KANs by masking post-activations",
+          "description": "DropKAN (Dropout Kolmogorov-Arnold Networks) is a regularization method that prevents co-adaptation of activation function weights in Kolmogorov-Arnold Networks (KANs). DropKAN operates by randomly masking some of the post-activations within the KANs computation graph, while scaling-up the retained post-activations. We show that this simple procedure that require minimal coding effort has a regularizing effect and consistently lead to better generalization of KANs. | code ｜",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Kolmogorov-Arnold Networks for Dynamics (KANDy) to learn governing equations from dynamical systems.",
+            "description": "DropKAN (Dropout Kolmogorov Arnold Networks)",
             "homepage": null,
-            "id": 1173474206,
-            "language": "Jupyter Notebook",
+            "id": 832089748,
+            "language": "Python",
             "license": null,
-            "last_commit": "2026-05-13T23:10:55Z",
+            "last_commit": "2025-06-23T13:57:19Z",
             "open_issues": 0,
-            "owner": "Center-For-Complex-Systems-Science",
-            "repo": "kandy",
-            "stars": 21,
-            "topics": [
-              "data-driven-dynamics",
-              "dynamical-systems",
-              "kandy",
-              "kolmogorov-arnold-networks",
-              "ode",
-              "partial-differential-equations"
-            ]
+            "owner": "Ghaith81",
+            "repo": "dropkan",
+            "stars": 20,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T15:15:01.843Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Rethinking the Function of Neurons in KANs",
+          "description": "The neurons of Kolmogorov-Arnold Networks (KANs) perform a simple summation motivated by the Kolmogorov-Arnold representation theorem, Our findings indicate that substituting the sum with the average function in KAN neurons results in significant performance enhancements compared to traditional KANs. Our study demonstrates that this minor modification contributes to the stability of training by confining the input to the spline within the effective range of the activation function. | code ｜",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "DropKAN (Dropout Kolmogorov Arnold Networks)",
+            "homepage": null,
+            "id": 832089748,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2025-06-23T13:57:19Z",
+            "open_issues": 0,
+            "owner": "Ghaith81",
+            "repo": "dropkan",
+            "stars": 20,
+            "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
         },
@@ -782,48 +824,6 @@
               "quantum-machine-learning",
               "variational-quantum-algorithms"
             ]
-          },
-          "first_seen": "2026-08-28T15:15:01.843Z"
-        },
-        {
-          "node_type": "item",
-          "title": "DropKAN: Regularizing KANs by masking post-activations",
-          "description": "DropKAN (Dropout Kolmogorov-Arnold Networks) is a regularization method that prevents co-adaptation of activation function weights in Kolmogorov-Arnold Networks (KANs). DropKAN operates by randomly masking some of the post-activations within the KANs computation graph, while scaling-up the retained post-activations. We show that this simple procedure that require minimal coding effort has a regularizing effect and consistently lead to better generalization of KANs. | code ｜",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "DropKAN (Dropout Kolmogorov Arnold Networks)",
-            "homepage": null,
-            "id": 832089748,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2025-06-23T13:57:19Z",
-            "open_issues": 0,
-            "owner": "Ghaith81",
-            "repo": "dropkan",
-            "stars": 19,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T15:15:01.843Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Rethinking the Function of Neurons in KANs",
-          "description": "The neurons of Kolmogorov-Arnold Networks (KANs) perform a simple summation motivated by the Kolmogorov-Arnold representation theorem, Our findings indicate that substituting the sum with the average function in KAN neurons results in significant performance enhancements compared to traditional KANs. Our study demonstrates that this minor modification contributes to the stability of training by confining the input to the spline within the effective range of the activation function. | code ｜",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "DropKAN (Dropout Kolmogorov Arnold Networks)",
-            "homepage": null,
-            "id": 832089748,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2025-06-23T13:57:19Z",
-            "open_issues": 0,
-            "owner": "Ghaith81",
-            "repo": "dropkan",
-            "stars": 19,
-            "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
         },
@@ -1144,6 +1144,27 @@
         },
         {
           "node_type": "item",
+          "title": "KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models",
+          "description": "code - An empirical study of KAN-based lookup tables for embedded inference, evaluating accuracy, memory and latency trade-offs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Repository for my paper",
+            "homepage": null,
+            "id": 1390030284,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-09-28T17:28:00Z",
+            "open_issues": 0,
+            "owner": "enthropy7",
+            "repo": "kan-lookup",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2027-01-02T10:10:54.598Z"
+        },
+        {
+          "node_type": "item",
           "title": "KANLib - A Modular, Extensible and Fast Kolmogorov-Arnold Network Implementation",
           "description": "code |",
           "children": [],
@@ -1242,6 +1263,40 @@
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
+          "description": "code - Documents the 2004-2011 FKN, NFKN, and MS-FNN architectures, shows that identity-activated layers are special cases of KAN layers on their covered domain (zero residual branch, shared per-input knots), compares domain-alignment regimes, and introduces a PyTorch reimplementation.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Neuro-fuzzy Kolmogorov's networks (NFKN) in PyTorch: KAN-like networks with B-spline synapses and readable fuzzy rules. Based on the author's research from 2004 to 2011.",
+            "homepage": null,
+            "id": 1515177676,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2027-01-02T09:50:02Z",
+            "open_issues": 0,
+            "owner": "vitaliy-ch25",
+            "repo": "nfkn",
+            "stars": 0,
+            "topics": [
+              "b-splines",
+              "fuzzy-logic",
+              "interpretable-machine-learning",
+              "kan",
+              "kolmogorov-arnold-networks",
+              "least-squares",
+              "neo-fuzzy-neuron",
+              "neuro-fuzzy",
+              "neuro-fuzzy-kolmogorovs-network",
+              "neuro-fuzzy-systems",
+              "pytorch",
+              "scikit-learn"
+            ]
+          },
+          "first_seen": "2027-01-02T10:10:54.598Z"
         }
       ],
       "title": "Papers"
@@ -1265,7 +1320,7 @@
             "open_issues": 267,
             "owner": "KindXiaoming",
             "repo": "pykan",
-            "stars": 16341,
+            "stars": 16353,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1286,7 +1341,7 @@
             "open_issues": 39,
             "owner": "Blealtan",
             "repo": "efficient-kan",
-            "stars": 4655,
+            "stars": 4657,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1307,7 +1362,7 @@
             "open_issues": 3,
             "owner": "GistNoesis",
             "repo": "FourierKAN",
-            "stars": 752,
+            "stars": 753,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1328,7 +1383,7 @@
             "open_issues": 7,
             "owner": "ZiyaoLi",
             "repo": "fast-kan",
-            "stars": 498,
+            "stars": 500,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1349,7 +1404,7 @@
             "open_issues": 11,
             "owner": "SynodicMonth",
             "repo": "ChebyKAN",
-            "stars": 417,
+            "stars": 418,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1370,7 +1425,7 @@
             "open_issues": 5,
             "owner": "WillHua127",
             "repo": "GraphKAN-Graph-Kolmogorov-Arnold-Networks",
-            "stars": 349,
+            "stars": 348,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1391,7 +1446,7 @@
             "open_issues": 5,
             "owner": "WillHua127",
             "repo": "GraphKAN-Graph-Kolmogorov-Arnold-Networks",
-            "stars": 349,
+            "stars": 348,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1412,7 +1467,7 @@
             "open_issues": 11,
             "owner": "chenziwenhaoshuai",
             "repo": "Vision-KAN",
-            "stars": 255,
+            "stars": 256,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1466,7 +1521,7 @@
             "open_issues": 0,
             "owner": "lif314",
             "repo": "X-KANeRF",
-            "stars": 179,
+            "stars": 180,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1487,7 +1542,7 @@
             "open_issues": 3,
             "owner": "zavareh1",
             "repo": "Wav-KAN",
-            "stars": 178,
+            "stars": 179,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1529,7 +1584,7 @@
             "open_issues": 4,
             "owner": "Indoxer",
             "repo": "LKAN",
-            "stars": 114,
+            "stars": 115,
             "topics": [
               "machine-learning"
             ]
@@ -1552,7 +1607,7 @@
             "open_issues": 0,
             "owner": "Zhangyanbo",
             "repo": "MLP-KAN",
-            "stars": 108,
+            "stars": 107,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1644,13 +1699,15 @@
             "id": 989577719,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-11T09:19:00Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-19T20:52:33Z",
+            "open_issues": 0,
             "owner": "alexshtf",
             "repo": "torchcurves",
             "stars": 76,
             "topics": [
+              "b-spline",
               "b-splines",
+              "bspline",
               "curve-fitting",
               "deep-learning",
               "embeddings",
@@ -1711,7 +1768,7 @@
             "open_issues": 0,
             "owner": "Boris-73-TA",
             "repo": "OrthogPolyKANs",
-            "stars": 40,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1732,7 +1789,7 @@
             "open_issues": 0,
             "owner": "SpaceLearner",
             "repo": "JacobiKAN",
-            "stars": 39,
+            "stars": 40,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -1781,12 +1838,12 @@
             "homepage": null,
             "id": 811308705,
             "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-09T17:22:08Z",
+            "license": "MIT",
+            "last_commit": "2026-12-18T12:29:49Z",
             "open_issues": 0,
             "owner": "hoangthangta",
             "repo": "BSRBF_KAN",
-            "stars": 33,
+            "stars": 34,
             "topics": [
               "b-splines",
               "efficientkan",
@@ -1900,8 +1957,8 @@
             "homepage": null,
             "id": 821368613,
             "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-09T17:23:04Z",
+            "license": "MIT",
+            "last_commit": "2026-12-18T12:30:14Z",
             "open_issues": 0,
             "owner": "hoangthangta",
             "repo": "KAN-SGAN",
@@ -2156,6 +2213,40 @@
           "first_seen": "2026-08-28T15:15:01.843Z"
         },
         {
+          "node_type": "item",
+          "title": "nfkn",
+          "description": "PyTorch implementation of arbitrary-depth Neuro-Fuzzy Kolmogorov's Networks (a KAN variant with zero residual branch and layer-shared per-input knots) with scikit-learn integration. |",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Neuro-fuzzy Kolmogorov's networks (NFKN) in PyTorch: KAN-like networks with B-spline synapses and readable fuzzy rules. Based on the author's research from 2004 to 2011.",
+            "homepage": null,
+            "id": 1515177676,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2027-01-02T09:50:02Z",
+            "open_issues": 0,
+            "owner": "vitaliy-ch25",
+            "repo": "nfkn",
+            "stars": 0,
+            "topics": [
+              "b-splines",
+              "fuzzy-logic",
+              "interpretable-machine-learning",
+              "kan",
+              "kolmogorov-arnold-networks",
+              "least-squares",
+              "neo-fuzzy-neuron",
+              "neuro-fuzzy",
+              "neuro-fuzzy-kolmogorovs-network",
+              "neuro-fuzzy-systems",
+              "pytorch",
+              "scikit-learn"
+            ]
+          },
+          "first_seen": "2027-01-02T10:10:54.598Z"
+        },
+        {
           "children": [
             {
               "node_type": "item",
@@ -2200,7 +2291,7 @@
                 "open_issues": 0,
                 "owner": "srigas",
                 "repo": "jaxKAN",
-                "stars": 113,
+                "stars": 114,
                 "topics": [
                   "flax",
                   "jax",
@@ -2318,7 +2409,7 @@
                 "open_issues": 13,
                 "owner": "AntonioTepsich",
                 "repo": "Convolutional-KANs",
-                "stars": 919,
+                "stars": 921,
                 "topics": [
                   "cnn",
                   "computer-vision",
@@ -2343,7 +2434,7 @@
                 "open_issues": 9,
                 "owner": "IvanDrokin",
                 "repo": "torch-conv-kan",
-                "stars": 532,
+                "stars": 533,
                 "topics": [
                   "computer-vision",
                   "convolutional-neural-networks",
@@ -2410,7 +2501,7 @@
                 "open_issues": 2,
                 "owner": "XiangboGaoBarry",
                 "repo": "KA-Conv",
-                "stars": 67,
+                "stars": 68,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2550,7 +2641,7 @@
                 "open_issues": 0,
                 "owner": "mpoluektov",
                 "repo": "kan-polar",
-                "stars": 61,
+                "stars": 60,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2588,11 +2679,11 @@
                 "id": 809253843,
                 "language": "Mojo",
                 "license": "MIT",
-                "last_commit": "2026-08-22T20:21:30Z",
+                "last_commit": "2026-12-31T10:29:37Z",
                 "open_issues": 0,
                 "owner": "dorjeduck",
                 "repo": "kamo",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2714,11 +2805,11 @@
             "id": 304116981,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-22T16:14:02Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-15T19:36:40Z",
+            "open_issues": 26,
             "owner": "pnnl",
             "repo": "neuromancer",
-            "stars": 1401,
+            "stars": 1407,
             "topics": [
               "constrained-optimization",
               "control-systems",
@@ -2751,7 +2842,7 @@
             "open_issues": 6,
             "owner": "AdityaNG",
             "repo": "kan-gpt",
-            "stars": 723,
+            "stars": 722,
             "topics": [
               "gpt",
               "kanformers",
@@ -2801,7 +2892,7 @@
             "open_issues": 11,
             "owner": "chenziwenhaoshuai",
             "repo": "Vision-KAN",
-            "stars": 255,
+            "stars": 256,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2822,7 +2913,7 @@
             "open_issues": 0,
             "owner": "lif314",
             "repo": "X-KANeRF",
-            "stars": 179,
+            "stars": 180,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2843,7 +2934,7 @@
             "open_issues": 4,
             "owner": "Tavish9",
             "repo": "KANeRF",
-            "stars": 152,
+            "stars": 153,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2864,7 +2955,7 @@
             "open_issues": 3,
             "owner": "CG80499",
             "repo": "KAN-GPT-2",
-            "stars": 125,
+            "stars": 124,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -2885,7 +2976,7 @@
             "open_issues": 3,
             "owner": "MSD-IRIMAS",
             "repo": "Simple-KAN-4-Time-Series",
-            "stars": 121,
+            "stars": 122,
             "topics": [
               "kannetworks",
               "kans",
@@ -3009,7 +3100,7 @@
             "open_issues": 1,
             "owner": "JianpanHuang",
             "repo": "KAN",
-            "stars": 35,
+            "stars": 36,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -3241,7 +3332,7 @@
             "open_issues": 267,
             "owner": "KindXiaoming",
             "repo": "pykan",
-            "stars": 16341,
+            "stars": 16353,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -3258,11 +3349,11 @@
             "id": 304116981,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-22T16:14:02Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-15T19:36:40Z",
+            "open_issues": 26,
             "owner": "pnnl",
             "repo": "neuromancer",
-            "stars": 1401,
+            "stars": 1407,
             "topics": [
               "constrained-optimization",
               "control-systems",
@@ -3295,7 +3386,7 @@
             "open_issues": 0,
             "owner": "team-daniel",
             "repo": "KAN",
-            "stars": 261,
+            "stars": 263,
             "topics": [
               "kolmogorov-arnold-networks"
             ]
@@ -3318,7 +3409,7 @@
             "open_issues": 3,
             "owner": "pg2455",
             "repo": "KAN-Tutorial",
-            "stars": 209,
+            "stars": 210,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -3339,7 +3430,7 @@
             "open_issues": 3,
             "owner": "pg2455",
             "repo": "KAN-Tutorial",
-            "stars": 209,
+            "stars": 210,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:01.843Z"
@@ -3356,11 +3447,11 @@
             "id": 545752139,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-10-15T14:42:52Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-21T14:21:20Z",
+            "open_issues": 6,
             "owner": "csinva",
             "repo": "imodelsX",
-            "stars": 177,
+            "stars": 178,
             "topics": [
               "ai",
               "deep-learning",
@@ -3491,10 +3582,10 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2026-07-17T23:08:59Z",
-                "open_issues": 41,
+                "open_issues": 40,
                 "owner": "gongminmin",
                 "repo": "KlayGE",
-                "stars": 2176,
+                "stars": 2179,
                 "topics": [
                   "cross-platform",
                   "d3d11",
@@ -3521,7 +3612,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T01:58:33.898Z",
+    "last_updated": "2027-01-02T10:10:54.598Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.",
@@ -3529,14 +3620,14 @@
       "id": 797540256,
       "language": null,
       "license": null,
-      "last_commit": "2026-10-13T02:22:19Z",
-      "open_issues": 6,
+      "last_commit": "2026-12-30T12:58:38Z",
+      "open_issues": 5,
       "owner": "mintisan",
       "repo": "awesome-kan",
-      "stars": 3296,
+      "stars": 3300,
       "topics": []
     },
-    "original_repository_sha": "759e0be4d43cb861313f924a534f88849930c89f",
+    "original_repository_sha": "959dbb16d078d0b08fcf2ba8b1c6ddccda9e83c3",
     "enhanced_repository": "enhansome/enhansome-kan",
     "enhanced_repository_description": null,
     "title": "Awesome KAN(Kolmogorov-Arnold Network) with stars"
